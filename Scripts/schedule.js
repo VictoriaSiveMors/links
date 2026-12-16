@@ -22,7 +22,7 @@ const SCHEDULE_TZ = "Europe/Dublin"; // fallback if a member has no tz
 
 const MEMBERS = {
   kill3rkai: { name: "Kill3rKai", color: "#4da6ff", tz: "Europe/Dublin", twitch: "https://www.twitch.tv/Kill3rKai" },
-  polaris: { name: "Polaris", color: "#a78bfa", tz: "Africa/Johannesburg", twitch: "https://www.twitch.tv/polaris1374_" },
+  polaris: { name: "Polaris", color: "#a78bfa", tz: "Africa/Johannesburg", twitch: "https://www.twitch.tv/polarisvt_" },
   orion: { name: "Orion", color: "#93a866", tz: "Africa/Johannesburg", twitch: "https://www.twitch.tv/orion1367" },
   lillyai: { name: "LillyAI", color: "#ff6eb4", tz: "Europe/Dublin", twitch: "https://www.twitch.tv/Kill3rKai" },
 };
