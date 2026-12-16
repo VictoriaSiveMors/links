@@ -54,7 +54,11 @@ const scheduleData = [
   { member: "kill3rkai", game: "CALL OF DUTY: MODERN WARFARE 4", date: "2026-12-04", time: "23:00", duration: 180, note: "CoD Footage Day" },
   { member: "kill3rkai", game: "CALL OF DUTY: MODERN WARFARE 4", date: "2026-12-05", time: "23:00", duration: 180, note: "Also A CoD Footage Day" },
   { member: "kill3rkai", game: "DRUNKEN GODDESS REFLUX", date: "2026-12-11", time: "23:00", duration: 180, note: "Drinking Games with Anime Women" },
-  { member: "kill3rkai", game: "DRUNKEN GODDESS REFLUX", date: "2026-12-12", time: "23:00", duration: 180, note: "Also Drinking Games With ANime Women (If I Dont Beat It Initially)" },
+  { member: "kill3rkai", game: "DRUNKEN GODDESS REFLUX", date: "2026-12-12", time: "23:00", duration: 180, note: "Also Drinking Games With Anime Women (If I Dont Beat It Initially)" },
+  { member: "kill3rkai", game: "UNTANGLE THE INTERNET", date: "2026-12-18", time: "23:00", duration: 180, note: "Untangling The Interned :D" },
+  { member: "kill3rkai", game: "DRUNKEN GODDESS REFLUX", date: "2026-12-19", time: "23:00", duration: 180, note: "Drinking Games With Anime Women Again..." },
+  { member: "kill3rkai", game: "No Stream Day", date: "2026-12-25", time: "23:00", duration: 180, off: true, note: "No Stream Day" },
+  { member: "kill3rkai", game: "No Stream Day", date: "2026-12-26", time: "23:00", duration: 180, off: true, note: "No Stream Day" },
 
 
   //  Polaris (midnight South Africa time = 23:00 Irish time) 
@@ -86,6 +90,8 @@ const scheduleData = [
   { member: "polaris", game: "Warthunder", date: "2026-12-05", time: "24:00", duration: 180, note: "Warthunder Stream" },
   { member: "polaris", game: "Warthunder", date: "2026-12-11", time: "24:00", duration: 180, note: "Warthunder Stream" },
   { member: "polaris", game: "Warthunder", date: "2026-12-12", time: "24:00", duration: 180, note: "Warthunder Stream" },
+  { member: "polaris", game: "Untangle The Internet", date: "2026-12-18", time: "24:00", duration: 180, note: "Untangle The Internet With VSM" },
+  { member: "polaris", game: "Warthunder", date: "2026-12-19", time: "24:00", duration: 180, note: "Warthunder Stream" },
 
   //  Orion (midnight South Africa time = 23:00 Irish time) 
   { member: "orion", game: "WARDOGS", date: "2026-09-18", time: "24:00", duration: 180, note: "WARDOGS WEEKEND!" },
@@ -113,7 +119,9 @@ const scheduleData = [
   { member: "orion", game: "Warthunder", date: "2026-12-04", time: "24:00", duration: 180, note: "Warthunder Stream" },
   { member: "orion", game: "Warthunder", date: "2026-12-05", time: "24:00", duration: 180, note: "Warthunder Stream" },
   { member: "orion", game: "Warthunder", date: "2026-12-11", time: "24:00", duration: 180, note: "Warthunder Stream" },
-  { member: "orion", game: "Warthunder", date: "2026-12-12", time: "24:00", duration: 180, note: "Warthunder Stream" },
+  { member: "orion", game: "F1 26", date: "2026-12-12", time: "24:00", duration: 180, note: "F1 26 Modded Stream" },
+  { member: "orion", game: "Untangle The Internet", date: "2026-12-18", time: "24:00", duration: 180, note: "Untangle The Internet With VSM" },
+  { member: "orion", game: "F1 26", date: "2026-12-12", time: "24:00", duration: 180, note: "F1 26 Modded Stream" },
 
   { member: "lillyai", game: "Minecraft", date: "2026-09-26", time: "23:00", duration: 180, note: "Taking on Polaris's Minecraft challenge!" },
 ];
