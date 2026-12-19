@@ -56,7 +56,7 @@ const scheduleData = [
   { member: "kill3rkai", game: "DRUNKEN GODDESS REFLUX", date: "2026-12-11", time: "23:00", duration: 180, note: "Drinking Games with Anime Women" },
   { member: "kill3rkai", game: "DRUNKEN GODDESS REFLUX", date: "2026-12-12", time: "23:00", duration: 180, note: "Also Drinking Games With Anime Women (If I Dont Beat It Initially)" },
   { member: "kill3rkai", game: "UNTANGLE THE INTERNET", date: "2026-12-18", time: "23:00", duration: 180, note: "Untangling The Interned :D" },
-  { member: "kill3rkai", game: "PLAYROOMS", date: "2026-12-19", time: "23:00", duration: 180, note: "Kai's Playing A horror Game" },
+  { member: "kill3rkai", game: "DUNKEN GODDESS REFLUX | HORROR GAME", date: "2026-12-19", time: "23:00", duration: 180, note: "Kai Will Roll A Wheel Between The Two Games!" },
   { member: "kill3rkai", game: "No Stream Day", date: "2026-12-25", time: "23:00", duration: 180, off: true, note: "No Stream Day" },
   { member: "kill3rkai", game: "No Stream Day", date: "2026-12-26", time: "23:00", duration: 180, off: true, note: "No Stream Day" },
 
