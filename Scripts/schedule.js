@@ -22,7 +22,7 @@ const SCHEDULE_TZ = "Europe/Dublin"; // fallback if a member has no tz
 
 const MEMBERS = {
   kill3rkai: { name: "Kill3rKai", color: "#4da6ff", tz: "Europe/Dublin", twitch: "https://www.twitch.tv/Kill3rKai" },
-  polaris: { name: "Polaris", color: "#a78bfa", tz: "Africa/Johannesburg", twitch: "https://www.twitch.tv/polaris1374_" },
+  polaris: { name: "Polaris", color: "#a78bfa", tz: "Africa/Johannesburg", twitch: "https://www.twitch.tv/polarisvt_" },
   orion: { name: "Orion", color: "#93a866", tz: "Africa/Johannesburg", twitch: "https://www.twitch.tv/orion1367" },
   lillyai: { name: "LillyAI", color: "#ff6eb4", tz: "Europe/Dublin", twitch: "https://www.twitch.tv/Kill3rKai" },
 };
@@ -56,7 +56,7 @@ const scheduleData = [
   { member: "kill3rkai", game: "DRUNKEN GODDESS REFLUX", date: "2026-12-11", time: "23:00", duration: 180, note: "Drinking Games with Anime Women" },
   { member: "kill3rkai", game: "DRUNKEN GODDESS REFLUX", date: "2026-12-12", time: "23:00", duration: 180, note: "Also Drinking Games With Anime Women (If I Dont Beat It Initially)" },
   { member: "kill3rkai", game: "UNTANGLE THE INTERNET", date: "2026-12-18", time: "23:00", duration: 180, note: "Untangling The Interned :D" },
-  { member: "kill3rkai", game: "DRUNKEN GODDESS REFLUX", date: "2026-12-19", time: "23:00", duration: 180, note: "Drinking Games With Anime Women Again..." },
+  { member: "kill3rkai", game: "DUNKEN GODDESS REFLUX | HORROR GAME", date: "2026-12-19", time: "23:00", duration: 180, note: "Kai Will Roll A Wheel Between The Two Games!" },
   { member: "kill3rkai", game: "No Stream Day", date: "2026-12-25", time: "23:00", duration: 180, off: true, note: "No Stream Day" },
   { member: "kill3rkai", game: "No Stream Day", date: "2026-12-26", time: "23:00", duration: 180, off: true, note: "No Stream Day" },
 
@@ -121,7 +121,7 @@ const scheduleData = [
   { member: "orion", game: "Warthunder", date: "2026-12-11", time: "24:00", duration: 180, note: "Warthunder Stream" },
   { member: "orion", game: "F1 26", date: "2026-12-12", time: "24:00", duration: 180, note: "F1 26 Modded Stream" },
   { member: "orion", game: "Untangle The Internet", date: "2026-12-18", time: "24:00", duration: 180, note: "Untangle The Internet With VSM" },
-  { member: "orion", game: "F1 26", date: "2026-12-19", time: "24:00", duration: 180, note: "F1 26 Modded Stream" },
+  { member: "orion", game: "Warthunder", date: "2026-12-19", time: "24:00", duration: 180, note: "Grinding Out A Warthunder Event" },
 
   { member: "lillyai", game: "Minecraft", date: "2026-09-26", time: "23:00", duration: 180, note: "Taking on Polaris's Minecraft challenge!" },
 ];
