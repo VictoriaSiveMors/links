@@ -92,6 +92,8 @@ const scheduleData = [
   { member: "polaris", game: "Warthunder", date: "2026-12-12", time: "24:00", duration: 180, note: "Warthunder Stream" },
   { member: "polaris", game: "Untangle The Internet", date: "2026-12-18", time: "24:00", duration: 180, note: "Untangle The Internet With VSM" },
   { member: "polaris", game: "Warthunder", date: "2026-12-19", time: "24:00", duration: 180, note: "Warthunder Stream" },
+  { member: "polaris", game: "ARMORED CORE VI FIRES OF RUBICON", date: "2026-12-26", time: "24:00", duration: 180, note: "ARMORED CORE VI FIRES OF RUBICON Stream" },
+  { member: "polaris", game: "SPEciAL EVENT!", date: "2026-01-02", time: "24:00", duration: 180, note: "Special Event Stream!" },
 
   //  Orion (midnight South Africa time = 23:00 Irish time) 
   { member: "orion", game: "WARDOGS", date: "2026-09-18", time: "24:00", duration: 180, note: "WARDOGS WEEKEND!" },
