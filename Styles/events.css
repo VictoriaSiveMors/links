@@ -1,0 +1,880 @@
+/* ============================================================
+   events.css — VSM events page (loads after shared.css)
+   Each event takes its member's colour from the --c / --rgb that events.js sets on it.
+   Layout: a big key visual and the details side by side, flipping sides every event,
+   with the visuals at different heights/shapes so the page zig-zags down.
+   ============================================================ */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* this page scrolls (shared.css locks the intro/hub pages) */
+html,
+body {
+    height: auto;
+    min-height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.page {
+    position: relative;
+    z-index: 10;
+    padding-top: var(--topbar-h);
+}
+
+.wrap {
+    width: min(1080px, calc(100% - 48px));
+    margin: 0 auto;
+    padding: 56px 0 40px;
+}
+
+/* ── heading ── */
+.head>* {
+    opacity: 0;
+    animation: fadeUp 0.9s var(--ease) forwards;
+}
+
+.head>*:nth-child(1) {
+    animation-delay: 0.8s;
+}
+
+.head>*:nth-child(2) {
+    animation-delay: 0.9s;
+}
+
+.head>*:nth-child(3) {
+    animation-delay: 1s;
+}
+
+.eyebrow {
+    margin-bottom: 18px;
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.85rem;
+    letter-spacing: 0.5em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.title {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 900;
+    font-size: clamp(2rem, 6vw, 3.6rem);
+    line-height: 1.1;
+    text-transform: uppercase;
+    text-shadow: -4px 0 26px rgba(77, 166, 255, 0.35), 4px 0 26px rgba(167, 139, 250, 0.35);
+}
+
+.sub {
+    margin-top: 14px;
+    font-size: 1.15rem;
+    letter-spacing: 0.03em;
+    color: var(--muted);
+}
+
+/* ── next up: countdown ── */
+.nextup {
+    margin-top: 34px;
+}
+
+.nu {
+    --c: #c8cffa;
+    --rgb: 200, 207, 250;
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 20px 36px;
+    padding: 24px 30px;
+    border: 1px solid rgba(var(--rgb), 0.3);
+    border-left: 3px solid var(--c);
+    background: linear-gradient(100deg, rgba(var(--rgb), 0.16), rgba(var(--rgb), 0.03) 72%);
+    clip-path: polygon(0 0, calc(100% - 24px) 0, 100% 24px, 100% 100%, 0 100%);
+    opacity: 0;
+    animation: fadeUp 0.9s var(--ease) 1.1s forwards;
+}
+
+.nu::after {
+    /* soft glow bleeding in from the member colour */
+    content: "";
+    position: absolute;
+    right: -60px;
+    top: -60px;
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(var(--rgb), 0.22), transparent 70%);
+    pointer-events: none;
+}
+
+.nu-k {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--c);
+}
+
+.nu-k i {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--c);
+    box-shadow: 0 0 10px var(--c);
+    animation: pulse 1.6s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    50% {
+        opacity: 0.35;
+        transform: scale(0.7);
+    }
+}
+
+.nu-t {
+    display: block;
+    margin-top: 10px;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 900;
+    font-size: clamp(1.3rem, 3.2vw, 2rem);
+    line-height: 1.15;
+    overflow-wrap: anywhere;
+    text-shadow: 0 0 28px rgba(var(--rgb), 0.4);
+    transition: color 0.2s ease;
+}
+
+.nu-t:hover,
+.nu-t:focus-visible {
+    color: var(--c);
+    outline: none;
+}
+
+.nu-m {
+    margin-top: 10px;
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.74rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.nu-clock {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    gap: 10px;
+}
+
+.cu {
+    min-width: 70px;
+    padding: 12px 8px 10px;
+    border: 1px solid rgba(var(--rgb), 0.3);
+    background: rgba(11, 12, 20, 0.65);
+    text-align: center;
+}
+
+.cu b {
+    display: block;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 900;
+    font-size: clamp(1.3rem, 3vw, 1.9rem);
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+}
+
+.cu span {
+    display: block;
+    margin-top: 8px;
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.58rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--c);
+}
+
+.nu-live {
+    position: relative;
+    z-index: 1;
+    padding: 10px 22px;
+    border: 1px solid #ff5a5f;
+    background: rgba(255, 90, 95, 0.14);
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.8rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: #ff7a7f;
+    animation: alertPulse 1.4s ease-in-out infinite;
+}
+
+@keyframes alertPulse {
+    50% {
+        box-shadow: 0 0 22px rgba(255, 90, 95, 0.45);
+    }
+}
+
+/* ── filters ── */
+.bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px 24px;
+    margin-top: 30px;
+    opacity: 0;
+    animation: fadeUp 0.9s var(--ease) 1.2s forwards;
+}
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.chip {
+    --c: var(--text);
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 8px 16px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--muted);
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.chip i {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--c);
+    box-shadow: 0 0 8px var(--c);
+}
+
+.chip small {
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: rgba(140, 150, 220, 0.12);
+    font-size: 0.62rem;
+    letter-spacing: 0.05em;
+}
+
+.chip:hover,
+.chip:focus-visible {
+    color: var(--text);
+    border-color: var(--c);
+    outline: none;
+}
+
+.chip.on {
+    color: var(--text);
+    border-color: var(--c);
+    background: rgba(140, 150, 220, 0.1);
+}
+
+.when {
+    display: inline-flex;
+    padding: 3px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+}
+
+.seg {
+    padding: 7px 16px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--muted);
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    transition: color 0.2s ease, background 0.2s ease;
+}
+
+.seg:hover,
+.seg:focus-visible {
+    color: var(--text);
+    outline: none;
+}
+
+.seg.on {
+    color: var(--text);
+    background: rgba(140, 150, 220, 0.18);
+}
+
+/* ── groups ── */
+.group {
+    margin-top: 56px;
+}
+
+.label {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.8rem;
+    font-weight: 400;
+    letter-spacing: 0.4em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.label::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, var(--border), transparent);
+}
+
+/* ═══════════ AN EVENT ═══════════ */
+.ev {
+    --cut: 26px;
+    --off: 16px;
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    align-items: center;
+    gap: clamp(30px, 6vw, 80px);
+    margin-top: clamp(56px, 9vw, 104px);
+    /* hidden until it scrolls into view (events.js adds .in) */
+    opacity: 0;
+    translate: 0 26px;
+    transition: opacity 0.8s var(--ease), translate 0.8s var(--ease);
+}
+
+.ev.in {
+    opacity: 1;
+    translate: 0 0;
+}
+
+.ev.flip {
+    grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+    --off: -16px;
+}
+
+.ev.flip .vis {
+    order: 2;
+}
+
+/* faint glow of the member's colour behind each event */
+.ev::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: 50%;
+    left: 18%;
+    width: 46%;
+    aspect-ratio: 1;
+    translate: 0 -50%;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(var(--rgb), 0.13), transparent 68%);
+    pointer-events: none;
+}
+
+.ev.flip::before {
+    left: auto;
+    right: 18%;
+}
+
+/* poster shapes + where they sit in their row — varied on purpose */
+.ev.r0 .frame {
+    aspect-ratio: 4 / 3;
+}
+
+.ev.r1 .frame {
+    aspect-ratio: 5 / 4;
+}
+
+.ev.r2 .frame {
+    aspect-ratio: 4 / 3;
+}
+
+.ev.r3 .frame {
+    aspect-ratio: 4 / 5;
+}
+
+.ev.a0 .vis {
+    align-self: start;
+}
+
+.ev.a1 .vis {
+    align-self: center;
+}
+
+.ev.a2 .vis {
+    align-self: end;
+}
+
+/* ── the key visual ── */
+.vis {
+    position: relative;
+    margin: 0 calc(var(--off) * -1 * 0) 0 0;
+}
+
+/* offset shadow-plate behind the poster */
+.vis::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    translate: var(--off) 16px;
+    background: rgba(var(--rgb), 0.16);
+    clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, var(--cut) 100%, 0 calc(100% - var(--cut)));
+    transition: translate 0.45s var(--ease), background 0.3s ease;
+}
+
+.ev:hover .vis::before {
+    translate: calc(var(--off) * 1.5) 24px;
+    background: rgba(var(--rgb), 0.26);
+}
+
+.frame {
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 28% 18%, rgba(var(--rgb), 0.5), transparent 62%),
+        linear-gradient(160deg, rgba(var(--rgb), 0.3), #0b0c14 78%);
+    clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, var(--cut) 100%, 0 calc(100% - var(--cut)));
+}
+
+/* fine diagonal texture */
+.frame::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(135deg, rgba(var(--rgb), 0.08) 0 2px, transparent 2px 16px);
+}
+
+/* thin border that follows the frame */
+.frame::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border: 1px solid rgba(var(--rgb), 0.55);
+    pointer-events: none;
+}
+
+/* the member's logo, circle-cropped, when the event has no poster of its own */
+.art {
+    position: absolute;
+    top: 46%;
+    left: 50%;
+    width: 46%;
+    aspect-ratio: 1;
+    translate: -50% -50%;
+    transition: scale 0.7s var(--ease);
+}
+
+.art::before {
+    content: "";
+    position: absolute;
+    inset: -30%;
+    background: radial-gradient(circle, rgba(var(--rgb), 0.4), transparent 65%);
+}
+
+.art img {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    clip-path: circle(var(--crop, 50%) at 50% 50%);
+}
+
+.poster {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: scale 0.7s var(--ease);
+}
+
+.ev:hover .art,
+.ev:hover .poster {
+    scale: 1.06;
+}
+
+/* the member's name, huge and outlined, behind everything */
+.ghost {
+    position: absolute;
+    right: 5%;
+    bottom: 3%;
+    max-width: 100%;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 900;
+    font-size: clamp(2.4rem, 6vw, 4.6rem);
+    line-height: 1;
+    text-transform: uppercase;
+    white-space: nowrap;
+    color: transparent;
+    -webkit-text-stroke: 1px rgba(var(--rgb), 0.38);
+    pointer-events: none;
+}
+
+/* light sweep on hover */
+.sheen {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(110deg, transparent 35%, rgba(255, 255, 255, 0.16) 50%, transparent 65%);
+    translate: -120% 0;
+    transition: translate 0.9s var(--ease);
+    pointer-events: none;
+}
+
+.ev:hover .sheen {
+    translate: 120% 0;
+}
+
+.ribbon {
+    position: absolute;
+    top: 14px;
+    left: 0;
+    padding: 6px 14px 6px 12px;
+    background: var(--c);
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.66rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: #0b0c14;
+}
+
+.ev.live .ribbon {
+    background: #ff5a5f;
+    color: #fff;
+    animation: alertPulse 1.4s ease-in-out infinite;
+}
+
+.ev.end .ribbon {
+    background: rgba(140, 150, 220, 0.35);
+    color: var(--text);
+}
+
+/* calendar-tile date stamp */
+.stamp {
+    position: absolute;
+    left: 16px;
+    bottom: 16px;
+    min-width: 62px;
+    padding: 8px 12px 7px;
+    border: 1px solid var(--c);
+    background: rgba(11, 12, 20, 0.82);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    text-align: center;
+    box-shadow: 0 0 22px -6px var(--c);
+}
+
+.stamp b {
+    display: block;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 900;
+    font-size: 1.7rem;
+    line-height: 1;
+}
+
+.stamp i {
+    display: block;
+    margin-top: 5px;
+    font-family: 'Share Tech Mono', monospace;
+    font-style: normal;
+    font-size: 0.64rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--c);
+}
+
+/* ended events: calmer */
+.ev.end .frame {
+    filter: saturate(0.45) brightness(0.85);
+}
+
+.ev.end .ev-title {
+    color: rgba(243, 246, 255, 0.82);
+}
+
+/* ── the details ── */
+.info {
+    position: relative;
+    min-width: 0;
+}
+
+/* big outlined number behind the title */
+.idx {
+    position: absolute;
+    top: -1.02em;
+    left: -0.04em;
+    z-index: -1;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 900;
+    font-size: clamp(3.6rem, 8vw, 6rem);
+    line-height: 1;
+    color: transparent;
+    -webkit-text-stroke: 1px rgba(var(--rgb), 0.3);
+    pointer-events: none;
+    user-select: none;
+}
+
+.ev-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 14px;
+    margin-bottom: 16px;
+}
+
+.who {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--c);
+}
+
+.av {
+    flex: none;
+    width: 30px;
+    height: 30px;
+    overflow: hidden;
+    border: 1px solid var(--c);
+    border-radius: 50%;
+    background: rgba(11, 12, 20, 0.8);
+    box-shadow: 0 0 14px -4px var(--c);
+}
+
+.av img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.tagpill {
+    padding: 3px 10px;
+    border: 1px solid rgba(var(--rgb), 0.45);
+    border-radius: 999px;
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.62rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--c);
+}
+
+.ev-title {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 900;
+    font-size: clamp(1.5rem, 3.4vw, 2.4rem);
+    line-height: 1.12;
+    letter-spacing: 0.02em;
+    overflow-wrap: anywhere;
+    text-shadow: 0 0 30px rgba(var(--rgb), 0.35);
+}
+
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 22px;
+    margin-top: 18px;
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.74rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.meta i {
+    margin-right: 8px;
+    color: var(--c);
+}
+
+.meta .rel {
+    color: var(--c);
+}
+
+.meta .rel b {
+    font-weight: 400;
+}
+
+.ev-body {
+    max-width: 52ch;
+    margin-top: 18px;
+    font-size: 1.12rem;
+    line-height: 1.62;
+    letter-spacing: 0.02em;
+    color: rgba(243, 246, 255, 0.68);
+}
+
+.cta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 24px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 20px;
+    border: 1px solid rgba(var(--rgb), 0.45);
+    border-radius: 999px;
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    transition: background 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn.primary {
+    background: rgba(var(--rgb), 0.16);
+}
+
+.btn:hover,
+.btn:focus-visible {
+    background: var(--c);
+    color: var(--bg);
+    box-shadow: 0 0 24px rgba(var(--rgb), 0.5);
+    outline: none;
+}
+
+/* ── nothing matches ── */
+.empty {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-top: 56px;
+    padding: 22px 24px;
+    border: 1px dashed rgba(var(--rgb), 0.35);
+    border-radius: 10px;
+    background: rgba(var(--rgb), 0.04);
+    opacity: 0.85;
+}
+
+.empty>i {
+    font-size: 1.4rem;
+    color: var(--c);
+}
+
+.ce-name {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+}
+
+.ce-note {
+    margin-top: 4px;
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.62rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.page-foot {
+    padding: 64px 0 10px;
+    text-align: center;
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.68rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+/* ── tablet / phone: stack, poster first ── */
+@media (max-width: 860px) {
+
+    .ev,
+    .ev.flip {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 34px;
+        --off: 12px;
+    }
+
+    .ev.flip .vis {
+        order: 0;
+    }
+
+    .vis {
+        width: calc(100% - 12px);
+        max-width: 560px;
+    }
+
+    .ev.r3 .frame {
+        aspect-ratio: 5 / 4;
+    }
+
+    .ev::before,
+    .ev.flip::before {
+        left: 10%;
+        right: auto;
+        top: 25%;
+        width: 70%;
+    }
+
+    .idx {
+        top: -0.92em;
+    }
+
+    .nu {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .wrap {
+        width: calc(100% - 32px);
+        padding-top: 36px;
+    }
+
+    .nu {
+        padding: 20px 18px;
+    }
+
+    .nu-clock {
+        gap: 8px;
+    }
+
+    .cu {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .when {
+        width: 100%;
+    }
+
+    .seg {
+        flex: 1;
+        padding-inline: 8px;
+    }
+
+    .meta {
+        gap: 8px 16px;
+    }
+
+    .label {
+        letter-spacing: 0.25em;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .ev {
+        opacity: 1;
+        translate: 0 0;
+    }
+}
