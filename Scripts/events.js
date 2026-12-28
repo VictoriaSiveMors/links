@@ -55,12 +55,22 @@
             body: "A new look, a new chapter, and a fresh start. Join us as LillyAI unveils her brand-new VT model for the first time during Polaris's Minecraft tournament. Come celebrate this exciting milestone and welcome LillyAI into her next chapter!",
             where: "Twitch",
             link: {
-                href: "https://www.twitch.tv/polarisvt_",
-                label: "Watch Polaris Live"
+                href: "https://www.twitch.tv/kill3rkai",
+                label: "Watch LillyAI Live"
+            }
+        },
+        {
+            start: "2027-01-08T22:00:00Z",
+            who: "orion",
+            type: "Debut",
+            title: "Orion — New PNGTuber Model Debut",
+            body: "A new look, a new chapter, and a fresh start. Join us as Orion unveils his brand-new PNG model for the first time during stream. Come celebrate this exciting milestone and welcome Orion into his next chapter!",
+            where: "Twitch",
+            link: {
+                href: "https://www.twitch.tv/orion1367",
+                label: "Watch Orion Live"
             }
         }
-
-
     ];
 
     var root = document.getElementById("eventsRoot");
