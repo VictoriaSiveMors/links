@@ -6,7 +6,7 @@
     if (!window.matchMedia("(pointer: fine)").matches) return;
 
     const DEFAULT_COLOR = "#f3f6ff"; // VSM white (all the colours combined)
-    const HOVER_SELECTOR = 'a, button, summary, [role="button"], .redacted';
+    const HOVER_SELECTOR = 'a, button, summary, [role="button"], .redacted, [data-cursor-hover]';
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const LAG = reduceMotion ? 1 : 0.22; // 1 = no lag
 
@@ -57,11 +57,13 @@
             requestAnimationFrame(tick);
         })();
 
-        // hover state + member colour, updated whenever the pointer enters a new element
-        document.addEventListener("mouseover", (e) => {
+        // hover state + member colour, including elements whose hover state changes in place
+        function updateHover(e) {
             root.classList.toggle("is-hover", !!e.target.closest(HOVER_SELECTOR));
             setColor(e.target);
-        }, { passive: true });
+        }
+        document.addEventListener("mouseover", updateHover, { passive: true });
+        document.addEventListener("pointermove", updateHover, { passive: true });
 
         // press + click pulse
         document.addEventListener("mousedown", (e) => {
