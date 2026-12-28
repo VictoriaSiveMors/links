@@ -55,8 +55,8 @@
             body: "A new look, a new chapter, and a fresh start. Join us as LillyAI unveils her brand-new VT model for the first time during Polaris's Minecraft tournament. Come celebrate this exciting milestone and welcome LillyAI into her next chapter!",
             where: "Twitch",
             link: {
-                href: "https://www.twitch.tv/polarisvt_",
-                label: "Watch Polaris Live"
+                href: "https://www.twitch.tv/kill3rkai",
+                label: "Watch LillyAI Live"
             }
         }
 
