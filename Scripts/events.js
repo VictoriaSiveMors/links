@@ -46,7 +46,21 @@
                 href: "https://www.twitch.tv/polarisvt_",
                 label: "Watch Polaris Live"
             }
+        },
+        {
+            start: "2026-09-26T22:00:00Z",
+            who: "lillyai",
+            type: "Debut",
+            title: "LillyAI — New VT Model Debut",
+            body: "A new look, a new chapter, and a fresh start. Join us as LillyAI unveils her brand-new VT model for the first time during Polaris's Minecraft tournament. Come celebrate this exciting milestone and welcome LillyAI into her next chapter!",
+            where: "Twitch",
+            link: {
+                href: "https://www.twitch.tv/polarisvt_",
+                label: "Watch Polaris Live"
+            }
         }
+
+
     ];
 
     var root = document.getElementById("eventsRoot");
@@ -103,13 +117,24 @@
         return now < ev.s ? "up" : (now <= ev.e ? "live" : "end");
     }
 
-    function fmtDate(d) {
-        return d.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", year: "numeric" });
-    }
+function fmtDate(d) {
+    return d.toLocaleDateString("en-GB", {
+        weekday: "short",
+        day: "numeric",
+        month: "short",
+        year: "numeric",
+        timeZone: "UTC"
+    });
+}
 
-    function fmtTime(d) {
-        return d.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", timeZoneName: "short" });
-    }
+function fmtTime(d) {
+    return d.toLocaleTimeString("en-GB", {
+        hour: "2-digit",
+        minute: "2-digit",
+        timeZone: "UTC"
+    }) + " GMT";
+}
+
 
     /* "Starts in 3d 4h" / "Live now" / "Ended 2 days ago" */
     function rel(ev, now) {
