@@ -29,36 +29,38 @@ const MEMBERS = {
 
 const scheduleData = [
   //  Kill3rKai (23:00 Irish time) 
-  { member: "kill3rkai", game: "WARDOGS", date: "2026-09-18", time: "23:00", duration: 180, note: "WARDOGS WEEKEND!" },
-  { member: "kill3rkai", game: "WARDOGS", date: "2026-09-19", time: "23:00", duration: 180, note: "WARDOGS WEEKEND!" },
-  { member: "kill3rkai", game: "BREAK DAY", date: "2026-09-25", time: "23:00", off: true, note: "No stream today" },
-  { member: "kill3rkai", game: "Minecraft", date: "2026-09-26", time: "23:00", duration: 180, note: "Taking on Polaris's Minecraft challenge!" },
-  { member: "kill3rkai", game: "WARDOGS", date: "2026-10-02", time: "23:00", duration: 180, note: "WARDOGS WEEKEND!" },
-  { member: "kill3rkai", game: "WARDOGS", date: "2026-10-03", time: "23:00", duration: 180, note: "WARDOGS WEEKEND!" },
-  { member: "kill3rkai", game: "ARC RAIDERS", date: "2026-10-09", time: "23:00", duration: 180, note: "ARC RAIDERS" },
-  { member: "kill3rkai", game: "ARC RAIDERS", date: "2026-10-10", time: "23:00", duration: 180, note: "ARC RAIDERS" },
-  { member: "kill3rkai", game: "PHASMOPHOBIA VR", date: "2026-10-23", time: "23:00", duration: 180, note: "Spooky Season!" },
-  { member: "kill3rkai", game: "PHASMOPHOBIA VR", date: "2026-10-24", time: "23:00", duration: 180, note: "Spooky Season!" },
-  { member: "kill3rkai", game: "VALORANT", date: "2026-10-16", time: "23:00", duration: 180, note: "COMP GRIND" },
-  { member: "kill3rkai", game: "VALORANT", date: "2026-10-17", time: "23:00", duration: 180, note: "COMP GRIND" },
-  { member: "kill3rkai", game: "No Stream Day", date: "2026-10-30", time: "23:00", duration: 180, off: true, note: "No Stream Day" },
-  { member: "kill3rkai", game: "No Stream Day", date: "2026-10-31", time: "23:00", duration: 180, off: true, note: "No Stream Day" },
-  { member: "kill3rkai", game: "CALL OF DUTY: MODERN WARFARE 4", date: "2026-11-06", time: "23:00", duration: 180, note: "CoD Footage Day" },
-  { member: "kill3rkai", game: "CALL OF DUTY: MODERN WARFARE 4", date: "2026-11-07", time: "23:00", duration: 180, note: "Also A CoD Footage Day" },
-  { member: "kill3rkai", game: "CALL OF DUTY: MODERN WARFARE 4", date: "2026-11-13", time: "23:00", duration: 180, note: "CoD Footage Day" },
-  { member: "kill3rkai", game: "Fortnite", date: "2026-11-14", time: "23:00", duration: 180, note: "Fortnite weekend" },
-  { member: "kill3rkai", game: "Grand Theft Auto VI", date: "2026-11-20", time: "23:00", duration: 180, note: "Grand Theft Auto VI Stream" },
-  { member: "kill3rkai", game: "Grand Theft Auto VI", date: "2026-11-21", time: "23:00", duration: 180, note: "Also A GTA 6 Stream" },
-  { member: "kill3rkai", game: "CALL OF DUTY: WARZONE", date: "2026-11-27", time: "23:00", duration: 180, note: "CoD Footage Day" },
-  { member: "kill3rkai", game: "CALL OF DUTY: WARZONE", date: "2026-11-28", time: "23:00", duration: 180, note: "Also A CoD Footage Day" },
-  { member: "kill3rkai", game: "CALL OF DUTY: MODERN WARFARE 4", date: "2026-12-04", time: "23:00", duration: 180, note: "CoD Footage Day" },
-  { member: "kill3rkai", game: "CALL OF DUTY: MODERN WARFARE 4", date: "2026-12-05", time: "23:00", duration: 180, note: "Also A CoD Footage Day" },
-  { member: "kill3rkai", game: "DRUNKEN GODDESS REFLUX", date: "2026-12-11", time: "23:00", duration: 180, note: "Drinking Games with Anime Women" },
-  { member: "kill3rkai", game: "DRUNKEN GODDESS REFLUX", date: "2026-12-12", time: "23:00", duration: 180, note: "Also Drinking Games With Anime Women (If I Dont Beat It Initially)" },
-  { member: "kill3rkai", game: "UNTANGLE THE INTERNET", date: "2026-12-18", time: "23:00", duration: 180, note: "Untangling The Interned :D" },
-  { member: "kill3rkai", game: "DUNKEN GODDESS REFLUX | HORROR GAME", date: "2026-12-19", time: "23:00", duration: 180, note: "Kai Will Roll A Wheel Between The Two Games!" },
-  { member: "kill3rkai", game: "No Stream Day", date: "2026-12-25", time: "23:00", duration: 180, off: true, note: "No Stream Day" },
-  { member: "kill3rkai", game: "No Stream Day", date: "2026-12-26", time: "23:00", duration: 180, off: true, note: "No Stream Day" },
+  { member: "kill3rkai", game: "WARDOGS", date: "2026-09-18", time: "22:00", duration: 180, note: "WARDOGS WEEKEND!" },
+  { member: "kill3rkai", game: "WARDOGS", date: "2026-09-19", time: "22:00", duration: 180, note: "WARDOGS WEEKEND!" },
+  { member: "kill3rkai", game: "BREAK DAY", date: "2026-09-25", time: "22:00", off: true, note: "No stream today" },
+  { member: "kill3rkai", game: "Minecraft", date: "2026-09-26", time: "22:00", duration: 180, note: "Taking on Polaris's Minecraft challenge!" },
+  { member: "kill3rkai", game: "WARDOGS", date: "2026-10-02", time: "22:00", duration: 180, note: "WARDOGS WEEKEND!" },
+  { member: "kill3rkai", game: "WARDOGS", date: "2026-10-03", time: "22:00", duration: 180, note: "WARDOGS WEEKEND!" },
+  { member: "kill3rkai", game: "ARC RAIDERS", date: "2026-10-09", time: "22:00", duration: 180, note: "ARC RAIDERS" },
+  { member: "kill3rkai", game: "ARC RAIDERS", date: "2026-10-10", time: "22:00", duration: 180, note: "ARC RAIDERS" },
+  { member: "kill3rkai", game: "PHASMOPHOBIA VR", date: "2026-10-23", time: "22:00", duration: 180, note: "Spooky Season!" },
+  { member: "kill3rkai", game: "PHASMOPHOBIA VR", date: "2026-10-24", time: "22:00", duration: 180, note: "Spooky Season!" },
+  { member: "kill3rkai", game: "VALORANT", date: "2026-10-16", time: "22:00", duration: 180, note: "COMP GRIND" },
+  { member: "kill3rkai", game: "VALORANT", date: "2026-10-17", time: "22:00", duration: 180, note: "COMP GRIND" },
+  { member: "kill3rkai", game: "No Stream Day", date: "2026-10-30", time: "22:00", duration: 180, off: true, note: "No Stream Day" },
+  { member: "kill3rkai", game: "No Stream Day", date: "2026-10-31", time: "22:00", duration: 180, off: true, note: "No Stream Day" },
+  { member: "kill3rkai", game: "CALL OF DUTY: MODERN WARFARE 4", date: "2026-11-06", time: "22:00", duration: 180, note: "CoD Footage Day" },
+  { member: "kill3rkai", game: "CALL OF DUTY: MODERN WARFARE 4", date: "2026-11-07", time: "22:00", duration: 180, note: "Also A CoD Footage Day" },
+  { member: "kill3rkai", game: "CALL OF DUTY: MODERN WARFARE 4", date: "2026-11-13", time: "22:00", duration: 180, note: "CoD Footage Day" },
+  { member: "kill3rkai", game: "Fortnite", date: "2026-11-14", time: "22:00", duration: 180, note: "Fortnite weekend" },
+  { member: "kill3rkai", game: "Grand Theft Auto VI", date: "2026-11-20", time: "22:00", duration: 180, note: "Grand Theft Auto VI Stream" },
+  { member: "kill3rkai", game: "Grand Theft Auto VI", date: "2026-11-21", time: "22:00", duration: 180, note: "Also A GTA 6 Stream" },
+  { member: "kill3rkai", game: "CALL OF DUTY: WARZONE", date: "2026-11-27", time: "22:00", duration: 180, note: "CoD Footage Day" },
+  { member: "kill3rkai", game: "CALL OF DUTY: WARZONE", date: "2026-11-28", time: "22:00", duration: 180, note: "Also A CoD Footage Day" },
+  { member: "kill3rkai", game: "CALL OF DUTY: MODERN WARFARE 4", date: "2026-12-04", time: "22:00", duration: 180, note: "CoD Footage Day" },
+  { member: "kill3rkai", game: "CALL OF DUTY: MODERN WARFARE 4", date: "2026-12-05", time: "22:00", duration: 180, note: "Also A CoD Footage Day" },
+  { member: "kill3rkai", game: "DRUNKEN GODDESS REFLUX", date: "2026-12-11", time: "22:00", duration: 180, note: "Drinking Games with Anime Women" },
+  { member: "kill3rkai", game: "DRUNKEN GODDESS REFLUX", date: "2026-12-12", time: "22:00", duration: 180, note: "Also Drinking Games With Anime Women (If I Dont Beat It Initially)" },
+  { member: "kill3rkai", game: "UNTANGLE THE INTERNET", date: "2026-12-18", time: "22:00", duration: 180, note: "Untangling The Interned :D" },
+  { member: "kill3rkai", game: "DUNKEN GODDESS REFLUX | HORROR GAME", date: "2026-12-19", time: "22:00", duration: 180, note: "Kai Will Roll A Wheel Between The Two Games!" },
+  { member: "kill3rkai", game: "No Stream Day", date: "2026-12-25", time: "22:00", duration: 180, off: true, note: "No Stream Day" },
+  { member: "kill3rkai", game: "No Stream Day", date: "2026-12-26", time: "22:00", duration: 180, off: true, note: "No Stream Day" },
+  { member: "kill3rkai", game: "No Stream Day", date: "2027-01-01", time: "22:00", duration: 180, off: true, note: "No Stream" },
+  { member: "kill3rkai", game: "A Way Out", date: "2027-01-02", time: "22:00", duration: 180, note: "Breaking Out Of Prison With Orion" },
 
 
   //  Polaris (midnight South Africa time = 23:00 Irish time) 
@@ -92,8 +94,10 @@ const scheduleData = [
   { member: "polaris", game: "Warthunder", date: "2026-12-12", time: "24:00", duration: 180, note: "Warthunder Stream" },
   { member: "polaris", game: "Untangle The Internet", date: "2026-12-18", time: "24:00", duration: 180, note: "Untangle The Internet With VSM" },
   { member: "polaris", game: "Warthunder", date: "2026-12-19", time: "24:00", duration: 180, note: "Warthunder Stream" },
+  { member: "polaris", game: "No Stream Day", date: "2026-12-25", time: "24:00", duration: 180, off: true, note: "No Stream" },
   { member: "polaris", game: "ARMORED CORE VI FIRES OF RUBICON", date: "2026-12-26", time: "24:00", duration: 180, note: "ARMORED CORE VI FIRES OF RUBICON Stream" },
-  { member: "polaris", game: "SPEciAL EVENT!", date: "2026-01-02", time: "24:00", duration: 180, note: "Special Event Stream!" },
+  { member: "polaris", game: "POLARIS SPECIAL EVENT!", date: "2027-01-02", time: "24:00", duration: 180, note: "Special Event Stream!" }, // add clickable button to events tab
+  { member: "polaris", game: "No Stream Day", date: "2027-01-01", time: "24:00", duration: 180, off: true, note: "No Stream" },
 
   //  Orion (midnight South Africa time = 23:00 Irish time) 
   { member: "orion", game: "WARDOGS", date: "2026-09-18", time: "24:00", duration: 180, note: "WARDOGS WEEKEND!" },
@@ -124,8 +128,13 @@ const scheduleData = [
   { member: "orion", game: "F1 26", date: "2026-12-12", time: "24:00", duration: 180, note: "F1 26 Modded Stream" },
   { member: "orion", game: "Untangle The Internet", date: "2026-12-18", time: "24:00", duration: 180, note: "Untangle The Internet With VSM" },
   { member: "orion", game: "Warthunder", date: "2026-12-19", time: "24:00", duration: 180, note: "Grinding Out A Warthunder Event" },
+  { member: "orion", game: "No Stream Day", date: "2026-12-25", time: "24:00", duration: 180, off: true, note: "No Stream" },
+  { member: "orion", game: "Warthunder", date: "2026-12-26", time: "24:00", duration: 180, note: "Grinding Out A Warthunder Event" },
+  { member: "orion", game: "No Stream Day", date: "2027-01-01", time: "24:00", duration: 180, off: true, note: "No Stream" },
+  { member: "orion", game: "A Way Out", date: "2027-01-02", time: "24:00", duration: 180, note: "Breaking Out Of Prison With Kill3rKai" },
+  { member: "orion", game: "ORION SPECIAL EVENT!", date: "2027-01-08", time: "24:00", duration: 180, note: "Special Event Stream!" }, // add clickable button to events tab
 
-  { member: "lillyai", game: "Minecraft", date: "2026-09-26", time: "23:00", duration: 180, note: "Taking on Polaris's Minecraft challenge!" },
+  { member: "lillyai", game: "Minecraft", date: "2026-09-26", time: "24:00", duration: 180, note: "Taking on Polaris's Minecraft challenge!" },
 ];
 
 (function () {
@@ -167,6 +176,7 @@ const scheduleData = [
   const fmtTime = (d) => d.toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
   const fmtDate = (d) => d.toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric" });
   const isLive = (e) => { const n = new Date(); return !e.off && n >= e.start && n <= e.end; };
+  const isSpecialEvent = (e) => /special event/i.test(e.game);
 
   function byDay() {
     const map = {};
@@ -224,6 +234,7 @@ const scheduleData = [
         <div class="e-game">${esc(e.game)}</div>
         <div class="e-time">${isLive(e) ? "LIVE NOW · " : ""}${e.off ? "OFF" : fmtTime(e.start)}</div>
         ${e.note ? `<div class="e-note">${esc(e.note)}</div>` : ""}
+        ${isSpecialEvent(e) ? `<a class="e-event-link" href="events.html"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i> View event details</a>` : ""}
         ${e.m.twitch && !e.off ? `<a class="e-watch" href="${esc(e.m.twitch)}" target="_blank" rel="noopener"><i class="fa-brands fa-twitch"></i> Watch on Twitch</a>` : ""}
       </div>`).join("");
     $("modal").classList.add("open");
